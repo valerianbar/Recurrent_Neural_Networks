@@ -1,0 +1,11 @@
+[project]
+name = "recurrent-neural-networks"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "ipykernel>=6.31.0",
+    "nbconvert>=7.16.6",
+    "tensorflow>=2.21.0",
+]
